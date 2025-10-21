@@ -1,0 +1,31 @@
+<svg width="1568.000000" height="1145.000000" viewBox="0 0 1568 1145" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<desc>
+			Created with Pixso.
+	</desc>
+	<defs>
+		<radialGradient gradientTransform="translate(317 422) rotate(90) scale(317 317)" cx="0.000000" cy="0.000000" r="1.000000" id="paint_radial_2_6_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#FFDF7C" stop-opacity="0.501961"/>
+			<stop offset="1.000000" stop-color="#F6FBF8" stop-opacity="0.000000"/>
+		</radialGradient>
+		<radialGradient gradientTransform="translate(1251 317) rotate(90) scale(317 317)" cx="0.000000" cy="0.000000" r="1.000000" id="paint_radial_2_7_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#B9CEEA"/>
+			<stop offset="1.000000" stop-color="#F6FBF8" stop-opacity="0.000000"/>
+		</radialGradient>
+		<radialGradient gradientTransform="translate(790 453) rotate(90) scale(317 317)" cx="0.000000" cy="0.000000" r="1.000000" id="paint_radial_2_8_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#B9CEEA"/>
+			<stop offset="1.000000" stop-color="#F6FBF8" stop-opacity="0.000000"/>
+		</radialGradient>
+		<radialGradient gradientTransform="translate(1244 828) rotate(90) scale(317 317)" cx="0.000000" cy="0.000000" r="1.000000" id="paint_radial_2_9_0" gradientUnits="userSpaceOnUse">
+			<stop stop-color="#FAB7B8"/>
+			<stop offset="1.000000" stop-color="#F6FBF8" stop-opacity="0.000000"/>
+		</radialGradient>
+	</defs>
+	<rect id="Rectangle 59" y="105.000000" width="634.000000" height="634.000000" fill="url(#paint_radial_2_6_0)" fill-opacity="1.000000"/>
+	<g opacity="0.700000">
+		<rect id="Rectangle 54" x="934.000000" width="634.000000" height="634.000000" fill="url(#paint_radial_2_7_0)" fill-opacity="1.000000"/>
+	</g>
+	<g opacity="0.700000">
+		<rect id="Rectangle 60" x="473.000000" y="136.000000" width="634.000000" height="634.000000" fill="url(#paint_radial_2_8_0)" fill-opacity="1.000000"/>
+	</g>
+	<rect id="Rectangle 56" x="927.000000" y="511.000000" width="634.000000" height="634.000000" fill="url(#paint_radial_2_9_0)" fill-opacity="1.000000"/>
+</svg>
