@@ -1,7 +1,12 @@
 const list = document.querySelectorAll('.switching li'),
-    blocks = document.querySelectorAll('.projects .content div')
+    blocks = document.querySelectorAll('.projects .content div'),
+    btnRegis = document.querySelector(".registerBtn"),
+    warningModal = document.querySelector(".warningModal")
 
 
+
+    
+    
 list.forEach((el)=>{
     el.addEventListener('click', ()=>{
         const class_tag = el.getAttribute('class')
@@ -51,15 +56,15 @@ navs.forEach((nav) => {
 //Modal window
 
 const btn = document.querySelector('.main button'),
-    win = document.querySelector('.window'),        
-    modal_window = document.querySelector('.modal_window')
+win = document.querySelector('.window'),        
+modal_window = document.querySelector('.modal_window')
 
-    
-    modal_window.addEventListener('click', (event) => {
-        if (!win.contains(event.target)) {
-            modal_window.style.display = 'none';
-        }
-    });
+
+modal_window.addEventListener('click', (event) => {
+    if (!win.contains(event.target)) {
+        modal_window.style.display = 'none';
+    }
+});
 
 btn.addEventListener('click', ()=>{
     modal_window.style.display = 'flex'
@@ -78,9 +83,9 @@ document.addEventListener('keydown',(el)=>{
 // menu
 
 const main = document.querySelector('body'),
-    menu = document.createElement('div'),
-    menuList = ['service', 'portfolio', 'about us', 'testimonials', 'contact us'],
-    icons = ['fa-brands fa-chromecast', 'fa-regular fa-address-card', 'fa-solid fa-newspaper', 'fa-solid fa-briefcase', 'fa-solid fa-phone'];
+menu = document.createElement('div'),
+menuList = ['service', 'portfolio', 'about us', 'testimonials', 'contact us'],
+icons = ['fa-brands fa-chromecast', 'fa-regular fa-address-card', 'fa-solid fa-newspaper', 'fa-solid fa-briefcase', 'fa-solid fa-phone'];
 
 
 menu.classList.add('menu');
@@ -92,11 +97,16 @@ menuList.map((el, index) => {
     li.innerHTML = `<a href="#${el}"><i class="${icons[index]}"></i>${el}</a>`;
     li.classList.add('list');
     menu.appendChild(li);
+    
+    
+    li.addEventListener('click',()=>{
+        menu.style.display = 'none'; 
+    })
 });
 
 document.addEventListener('contextmenu', (event) => {
     event.preventDefault();
-
+    
     if (event.target.tagName !== 'DIV') {
         let z = event.pageX; 
         let y = event.pageY;
@@ -116,3 +126,10 @@ document.addEventListener('click', (event) => {
 
 // add images Testimonials block
 
+
+btnRegis.addEventListener('click',()=>{
+    warningModal.classList.add("warningModalActive")
+    setTimeout(() => {
+        warningModal.classList.remove("warningModalActive")
+    }, 3000);
+})

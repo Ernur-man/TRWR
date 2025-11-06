@@ -3,17 +3,23 @@
     padding-top: 100px;
     padding-bottom: 100px;
     background: #E9EFFC;
+    position: relative;
     .container{
         width: 1200px;
         margin: 0 auto;
         .flex_between;
+        flex-wrap: wrap;
+        text-align: center; 
         aside{
-            &:first-child{
+
+            &:nth-child(1){
                 img{
                     width: 70%;
                 }
             }
-            &:last-child{
+            &:nth-child(2){
+                text-align: left;
+                margin-bottom: 100px;
                 form{
                     width: 400px;
                     padding: 20px;
@@ -67,5 +73,37 @@
                 }
             }
         }
+        >article{
+            width: 1000px;
+            margin: 0 auto;
+            padding-top: 40px;
+            border-top: 1px solid rgba(71, 85, 105, 1);
+            p{
+                .txt;
+                font-size: 16px;
+                font-weight: 500;
+            }
+        }
+    }
+    .warningModal{
+        position: absolute;
+        bottom: 200px;
+        right: 0;
+        width: 250px;
+        border-radius: 10px 0 0 10px;
+        height: 100px;
+        background: white;
+        .flex_center;
+        opacity: 0;
+        transition: 0.3s;
+        h4{
+            .head;
+            font-size: 16px;
+        }
+    }
+    .warningModalActive{
+        opacity: 1;
     }
 }
+
+
