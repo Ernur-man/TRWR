@@ -1,12 +1,15 @@
 const list = document.querySelectorAll('.switching li'),
     blocks = document.querySelectorAll('.projects .content div'),
-    btnRegis = document.querySelector(".registerBtn"),
-    warningModal = document.querySelector(".warningModal")
+    form = document.querySelector(".register form"),
+    warningModal = document.querySelector(".warningModal"),
+    name_input = document.querySelectorAll('.register .name'),
+    email_input = document.querySelectorAll('.register .email');
 
 
 
-    
-    
+
+
+
 list.forEach((el)=>{
     el.addEventListener('click', ()=>{
         const class_tag = el.getAttribute('class')
@@ -16,11 +19,11 @@ list.forEach((el)=>{
                 blocks.forEach((el)=>{
                     if(el.getAttribute('id') != tags.getAttribute('id')){
                         el.style.display = 'none'
-                    }   
+                    }
                     else{
                         tags.style.display = 'block'
                     }
-                })  
+                })
             }
         }
     })
@@ -34,9 +37,9 @@ blocks.forEach((el)=>{
 })
 
 
-//Third Block choose tarif
+//Service choose tarif
 
-const navs = document.querySelectorAll('.thirdBlock nav')
+const navs = document.querySelectorAll('.services nav')
 
 navs.forEach((nav) => {
     nav.addEventListener('click', (event) => {
@@ -53,10 +56,10 @@ navs.forEach((nav) => {
     });
 });
 
-//Modal window
+//Modal window, Black Layer + Contact Form
 
 const btn = document.querySelector('.main button'),
-win = document.querySelector('.window'),        
+win = document.querySelector('.window'),
 modal_window = document.querySelector('.modal_window')
 
 
@@ -71,16 +74,16 @@ btn.addEventListener('click', ()=>{
 })
 
 
-//Document 
+//Document Block Ctrl c or Ctrl x
 
 document.addEventListener('keydown',(el)=>{
-    let key = el.key.toLocaleLowerCase()
+    let key = el.key.toLowerCase()
     if(key == "c" || key == "x"){
         el.preventDefault()
     }
 })
 
-// menu
+// Context menu
 
 const main = document.querySelector('body'),
 menu = document.createElement('div'),
@@ -89,26 +92,26 @@ icons = ['fa-brands fa-chromecast', 'fa-regular fa-address-card', 'fa-solid fa-n
 
 
 menu.classList.add('menu');
-menu.style.display = 'none'; 
-main.appendChild(menu); 
+menu.style.display = 'none';
+main.appendChild(menu);
 
 menuList.map((el, index) => {
     const li = document.createElement('li');
     li.innerHTML = `<a href="#${el}"><i class="${icons[index]}"></i>${el}</a>`;
     li.classList.add('list');
     menu.appendChild(li);
-    
-    
+
+
     li.addEventListener('click',()=>{
-        menu.style.display = 'none'; 
+        menu.style.display = 'none';
     })
 });
 
 document.addEventListener('contextmenu', (event) => {
     event.preventDefault();
-    
+
     if (event.target.tagName !== 'DIV') {
-        let z = event.pageX; 
+        let z = event.pageX;
         let y = event.pageY;
         menu.style.top = `${y}px`;
         menu.style.left = `${z}px`;
@@ -118,18 +121,23 @@ document.addEventListener('contextmenu', (event) => {
 
 document.addEventListener('click', (event) => {
     if (!menu.contains(event.target)) {
-        menu.style.display = 'none'; 
+        menu.style.display = 'none';
     }
 });
 
 
 
-// add images Testimonials block
+// Register
 
 
-btnRegis.addEventListener('click',()=>{
-    warningModal.classList.add("warningModalActive")
-    setTimeout(() => {
-        warningModal.classList.remove("warningModalActive")
-    }, 3000);
+form.addEventListener('submit',(e)=>{
+    e.preventDefault()
+    if(name_input.value != "" && email_input.value != ""){
+        warningModal.classList.add("warningModalActive")
+        setTimeout(() => {
+            warningModal.classList.remove("warningModalActive")
+            form.reset()
+        }, 3000);
+    }
+
 })

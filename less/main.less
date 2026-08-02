@@ -8,10 +8,13 @@
         background: url(../img/fon.svg);
         .container{
             width: 1200px;
+            height: 100%;
             margin: 0 auto;
+
             header{
                 .flex_between;
                 padding: 10px;
+                margin-bottom: 12%;
                 menu{
                     width: 500px;
                     .flex_between;
@@ -29,6 +32,42 @@
                     box-shadow: 0px 20px 20px -8px rgba(83, 128, 234, 0.2);
                     background: rgb(83, 128, 234);
                     transition: 0.3s;
+                    &:hover{
+                        color: rgb(83, 128, 234);
+                        background: white;
+                    }
+                }
+            }
+            article{
+                width: 600px;
+                margin: 0 auto;
+                text-align: center;
+                border-radius: 20px;
+                background: rgba(0, 0, 0, 0.016);
+                padding: 30px;
+                opacity: 0.9;
+                h1{
+                    font-size: 40px;
+                    font-weight: 700;
+                    line-height: 60px;
+                    span{
+                        color: rgb(83, 128, 234);
+                        font-weight: 700;
+                    }
+                }
+                p{
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 30px;
+                    margin-top: 20px;
+                }
+                button{
+                    .btn;
+                    border-radius: 31px;
+                    box-shadow: 0px 20px 20px -8px rgba(83, 128, 234, 0.2);
+                    background: rgb(83, 128, 234);
+                    transition: 0.3s;
+                    margin-top: 20px;
                     &:hover{
                         color: rgb(83, 128, 234);
                         background: white;
