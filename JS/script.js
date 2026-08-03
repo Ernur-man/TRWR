@@ -10,22 +10,27 @@ const list = document.querySelectorAll('.switching li'),
 
 
 
-list.forEach((el)=>{
-    el.addEventListener('click', ()=>{
-        const class_tag = el.getAttribute('class')
-        const tag = document.querySelector(`.content`)
-        for (let tags of tag.children){
-            if (tags.getAttribute('id') == class_tag){
-                blocks.forEach((el)=>{
-                    if(el.getAttribute('id') != tags.getAttribute('id')){
-                        el.style.display = 'none'
+list.forEach((li)=>{
+    li.addEventListener('click', ()=>{
+        const class_tag = li.getAttribute('class')
+        const content = document.querySelector(`.content`)
+
+        for (let tag of content.children){
+            if (tag.getAttribute('id') == class_tag){
+                blocks.forEach((content)=>{
+                    if(content.getAttribute('id') != tag.getAttribute('id')){
+                        content.style.display = 'none'
                     }
                     else{
-                        tags.style.display = 'block'
+                        tag.style.display = 'block'
                     }
                 })
             }
         }
+        list.forEach((el)=>{
+            el.style.color = "black"
+        })
+        li.style.color = "blue"
     })
 })
 
@@ -74,14 +79,7 @@ btn.addEventListener('click', ()=>{
 })
 
 
-//Document Block Ctrl c or Ctrl x
 
-document.addEventListener('keydown',(el)=>{
-    let key = el.key.toLowerCase()
-    if(key == "c" || key == "x"){
-        el.preventDefault()
-    }
-})
 
 // Context menu
 
