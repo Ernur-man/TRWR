@@ -65,18 +65,29 @@ navs.forEach((nav) => {
 
 const btn = document.querySelector('.main button'),
 win = document.querySelector('.window'),
-modal_window = document.querySelector('.modal_window')
+modalWindow = document.querySelector('.modal_window'),
+modalForm = document.querySelector('.window>form')
+
+modalForm.addEventListener('submit', (e)=>{
+    e.preventDefault();
+    modalForm.reset();
+    setTimeout(()=>{
+        modalWindow.style.display = "none";
+    }, 500)
+})
 
 
-modal_window.addEventListener('click', (event) => {
-    if (!win.contains(event.target)) {
-        modal_window.style.display = 'none';
+modalWindow.addEventListener('click', (event) => {
+    if (event.target === modalWindow) {
+        modalWindow.style.display = "none";
     }
 });
 
 btn.addEventListener('click', ()=>{
-    modal_window.style.display = 'flex'
+    modalWindow.style.display = 'flex'
 })
+
+
 
 
 
